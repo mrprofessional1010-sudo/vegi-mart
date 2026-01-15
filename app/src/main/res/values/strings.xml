@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">VegieMart</string>
+    
+    <!-- Auth Strings -->
+    <string name="login_title">Welcome Back!</string>
+    <string name="login_subtitle">Sign in to continue</string>
+    <string name="email_hint">Email Address</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">Login</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="sign_up_prompt">Don\'t have an account? Sign Up</string>
+    
+    <!-- Errors -->
+    <string name="error_email_empty">Email is required</string>
+    <string name="error_email_invalid">Invalid email address</string>
+    <string name="error_password_empty">Password is required</string>
+    <string name="error_password_short">Password must be at least 6 characters</string>
+    <string name="error_invalid_credentials">Invalid email or password</string>
+    
+    <!-- Home Strings -->
+    <string name="welcome_user">Hi, %s!</string>
+    <string name="search_hint">Search for vegetables...</string>
+    <string name="section_categories">Categories</string>
+    <string name="section_fresh_vegetables">Fresh Vegetables</string>
+    
+    <!-- Accessibility -->
+    <string name="cd_vegetable_image">Vegetable Image</string>
+    <string name="cd_cart_icon">Cart</string>
+</resources>
